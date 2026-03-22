@@ -1,0 +1,237 @@
+<resources>
+    <string name="app_name">jomer</string>
+    <string name="brand_name">Jomer Orbe</string>
+    <string name="brand_tagline">Cake Shop</string>
+    <string name="hero_title">Indulge in\nSweet Moments</string>
+    <string name="hero_subtitle">Handcrafted Cakes,\nDelivered Fresh!</string>
+    <string name="section_categories">Shop Categories</string>
+    <string name="section_featured">Featured Treats</string>
+    <string name="section_discover">Discover Our Magic</string>
+    <string name="section_favorites">Customer Favorites</string>
+    <string name="category_birthday">Birthday\nCakes</string>
+    <string name="category_wedding">Wedding\nCakes</string>
+    <string name="category_cupcakes">Cupcakes</string>
+    <string name="category_pastries">Pastries</string>
+    <string name="category_desserts">Desserts</string>
+    <string name="treat_red_velvet">Classic Red Velvet</string>
+    <string name="treat_chocolate">Chocolate Fudge Drip</string>
+    <string name="treat_strawberry">Strawberry Dream</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="discover_custom">Custom Designs</string>
+    <string name="discover_specials">Daily Specials</string>
+    <string name="cd_profile">Profile</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_cart">Cart</string>
+
+    <string name="auth_required_title">Login required</string>
+    <string name="auth_required_subtitle">Please choose how you want to continue.</string>
+    <string name="auth_customer">Customer</string>
+    <string name="auth_seller">Seller</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="close">Close</string>
+
+    <string name="seller_register_title">Seller Registration</string>
+    <string name="first_name">First name</string>
+    <string name="middle_initial_optional">Middle initial (optional)</string>
+    <string name="last_name">Last name</string>
+    <string name="age">Age</string>
+    <string name="gender">Gender</string>
+    <string name="contact_number">Contact number</string>
+    <string name="government_id">Govt. ID</string>
+    <string name="government_id_file">Govt. ID (file)</string>
+    <string name="choose_gov_id_file">Choose Govt. ID file</string>
+    <string name="backend_url_title">Server setup</string>
+    <string name="backend_url_hint">Backend URL</string>
+    <string name="backend_url_message">Enter your PC IP and port (example: http://192.168.1.5:8080). Your phone and PC must be on the same Wi‑Fi.</string>
+    <string name="debug_error_title">Request failed</string>
+    <string name="copy">Copy</string>
+    <string name="debug_copied">Copied.</string>
+    <string name="field_required">Required.</string>
+    <string name="requesting_otp">Requesting OTP…</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="register_fill_required">Please fill all required fields.</string>
+    <string name="register_invalid_age">Invalid age.</string>
+    <string name="register_password_mismatch">Passwords do not match.</string>
+    <string name="register_otp_title">OTP verification</string>
+    <string name="register_otp_message_format">Enter OTP sent to your email.</string>
+    <string name="register_success">Seller account registered.</string>
+
+    <string name="seller_login_title">Seller Login</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="login_otp_title">OTP sent</string>
+    <string name="login_otp_message_format">OTP sent to your email.</string>
+    <string name="login_fill_required">Please enter email, password, and OTP.</string>
+    <string name="login_invalid_credentials">Invalid email or password.</string>
+    <string name="login_send_otp_first">Please send OTP first.</string>
+    <string name="login_success">Login successful.</string>
+
+    <string name="seller_welcome">Welcome, Seller</string>
+    <string name="seller_welcome_subtitle">Manage your cakes and incoming orders</string>
+    <string name="search_my_cakes">Search my cakes</string>
+    <string name="seller_orders_title">Incoming Orders</string>
+    <string name="seller_my_cakes_title">My Cake Designs</string>
+    <string name="accept">Accept</string>
+    <string name="reject">Reject</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="seller_order_1_title">Order #1024 • Classic Red Velvet</string>
+    <string name="seller_order_1_subtitle">Qty 1 • Message: “Happy Birthday!”</string>
+    <string name="seller_order_2_title">Order #1025 • Strawberry Dream</string>
+    <string name="seller_order_2_subtitle">Qty 2 • Pickup: Tomorrow 3:00 PM</string>
+    <string name="seller_cake_desc_1">Moist red velvet with cream cheese frosting.</string>
+    <string name="seller_cake_desc_2">Rich chocolate drip with fudgy layers.</string>
+    <string name="seller_cake_desc_3">Strawberry sponge with fresh cream.</string>
+
+    <string name="seller_edit_title">Edit cake</string>
+    <string name="cake_name">Cake name</string>
+    <string name="price">Price</string>
+    <string name="description">Description</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="confirm_edit_title">Save changes?</string>
+    <string name="confirm_edit_message">This will update your cake details.</string>
+    <string name="confirm_delete_title">Delete this cake?</string>
+    <string name="confirm_delete_message">This action can’t be undone.</string>
+    <string name="confirm">Confirm</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_my_cakes">My Cakes</string>
+    <string name="nav_my_orders">My Orders</string>
+    <string name="nav_my_shop">My Shop</string>
+    <string name="nav_profit">Profit</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="add_cake">Add Cake</string>
+    <string name="edit_cake">Edit Cake</string>
+    <string name="product_name">Product name</string>
+    <string name="category">Category</string>
+    <string name="category_birthday_plain">Birthday cakes</string>
+    <string name="category_wedding_plain">Wedding cakes</string>
+    <string name="category_cupcakes_plain">Cup cakes</string>
+    <string name="category_pastries_plain">Pastries</string>
+    <string name="category_desserts_plain">Dessert</string>
+    <string name="choose_picture">Choose cake picture</string>
+    <string name="cake_description">Cake description</string>
+    <string name="cake_price">Cake price</string>
+    <string name="discount_price_optional">Discount price (optional)</string>
+    <string name="coupon_code_optional">Coupon code (optional)</string>
+    <string name="mark_as_new">Mark as new</string>
+    <string name="label_new">NEW</string>
+    <string name="label_old">OLD</string>
+    <string name="label_price_value">Price: ₱35.00</string>
+    <string name="label_discount_value">Discount: ₱29.00</string>
+    <string name="label_coupon_value">Coupon: SAVE3</string>
+    <string name="label_price_value_format">Price: %1$s</string>
+    <string name="label_discount_value_format">Discount: %1$s</string>
+    <string name="label_coupon_value_format">Coupon: %1$s</string>
+    <string name="no_cakes_found">No cakes found.</string>
+    <string name="confirm_add_title">Add this cake?</string>
+    <string name="confirm_add_message">This will add the cake to your listings.</string>
+    <string name="confirm_delete_cake_message_format">Delete “%1$s”?</string>
+    <string name="filter">Filter</string>
+    <string name="filter_category_title">Filter by category</string>
+    <string name="filter_all_categories">All categories</string>
+    <string name="tab_incoming">Incoming</string>
+    <string name="tab_accepted">Accepted</string>
+    <string name="tab_to_deliver">To Deliver</string>
+    <string name="tab_delivered">Delivered</string>
+    <string name="tab_failed">Failed</string>
+    <string name="no_orders_found">No orders found.</string>
+    <string name="ready_to_ship">Ready to ship</string>
+    <string name="view">View</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="status_attempting">Attempting</string>
+    <string name="status_failed">Failed</string>
+    <string name="order_review_title">Accept / Reject Review</string>
+    <string name="ready_to_ship_review_title">Ready to ship review</string>
+    <string name="order_details_title">Order details</string>
+    <string name="section_product_description">------Product Description------</string>
+    <string name="section_customer_information">-------Customer Information--------</string>
+    <string name="label_quantity_value">Quantity: 1</string>
+    <string name="label_price_short_value">Price: ₱0.00</string>
+    <string name="label_customer_name_value">Customer: —</string>
+    <string name="label_address_value">Address: —</string>
+    <string name="label_message_value">Message: —</string>
+    <string name="label_add_ons_value">Add ons: —</string>
+    <string name="label_unit_price_value">Unit price: ₱0.00</string>
+    <string name="label_price_per_quantity_value">Price per quantity: ₱0.00</string>
+    <string name="label_total_price_value">Total price: ₱0.00</string>
+    <string name="label_gender_value">Gender: —</string>
+    <string name="label_contact_value">Contact: —</string>
+    <string name="label_quantity_value_format">Quantity: %1$d</string>
+    <string name="label_price_short_value_format">Price: %1$s</string>
+    <string name="label_customer_name_value_format">Customer: %1$s</string>
+    <string name="label_address_value_format">Address: %1$s</string>
+    <string name="label_message_value_format">Message: %1$s</string>
+    <string name="label_add_ons_value_format">Add ons: %1$s</string>
+    <string name="label_unit_price_value_format">Unit price: %1$s</string>
+    <string name="label_price_per_quantity_value_format">Price per quantity: %1$s</string>
+    <string name="label_total_price_value_format">Total price: %1$s</string>
+    <string name="label_gender_value_format">Gender: %1$s</string>
+    <string name="label_contact_value_format">Contact: %1$s</string>
+    <string name="label_coupon_discount_value_format">Coupon: %1$s (%2$s → %3$s)</string>
+    <string name="reject_title">Reject order</string>
+    <string name="reject_reason_hint">Description</string>
+    <string name="delivery_reason_hint">Delivery reason fail inbox</string>
+
+    <string name="my_shop_title">My Shop</string>
+    <string name="shop_name_hint">Shop name</string>
+    <string name="shop_name_saved">Shop name saved.</string>
+    <string name="product_reviews_title">Product Reviews</string>
+    <string name="view_reviews">View reviews</string>
+    <string name="average_rating_format">Average: %1$.1f</string>
+    <string name="review_count_format">Reviews: %1$d</string>
+    <string name="reviews_for_product_format">Reviews • %1$s</string>
+    <string name="no_reviews_found">No reviews found.</string>
+
+    <string name="profit_title">Profit</string>
+    <string name="profit_total_sales">Total sales</string>
+    <string name="profit_total_orders">Total orders</string>
+    <string name="profit_delivered_orders">Delivered orders</string>
+    <string name="profit_failed_orders">Failed orders</string>
+    <string name="profit_net_profit">Net profit</string>
+    <string name="profit_pie_title">Orders breakdown</string>
+    <string name="profit_bar_title">Sales by product</string>
+
+    <string name="profile_title">My Profile</string>
+    <string name="profile_account_section">Account</string>
+    <string name="profile_security_section">Security</string>
+    <string name="profile_login_frequency">Login frequency</string>
+    <string name="profile_username_hint">User name</string>
+    <string name="profile_government_id_hint">Government ID</string>
+    <string name="profile_choose_government_id">Update government ID</string>
+    <string name="profile_email_hint">Email</string>
+    <string name="profile_current_password_hint">Current password</string>
+    <string name="profile_new_password_hint">New password</string>
+    <string name="profile_change_email">Change email</string>
+    <string name="profile_change_password">Change password</string>
+    <string name="profile_otp_title">OTP verification</string>
+    <string name="profile_otp_hint">OTP code</string>
+    <string name="profile_otp_message_format">Enter OTP sent to your email.\nDemo OTP: %1$s</string>
+    <string name="profile_wrong_otp">Wrong OTP code.</string>
+    <string name="profile_invalid_email">Invalid email.</string>
+    <string name="profile_wrong_password">Wrong current password.</string>
+    <string name="profile_password_too_short">Password must be at least 6 characters.</string>
+    <string name="profile_email_updated">Email updated.</string>
+    <string name="profile_password_updated">Password updated.</string>
+    <string name="profile_saved">Saved.</string>
+
+    <string-array name="seller_cake_categories">
+        <item>@string/category_birthday_plain</item>
+        <item>@string/category_wedding_plain</item>
+        <item>@string/category_cupcakes_plain</item>
+        <item>@string/category_pastries_plain</item>
+        <item>@string/category_desserts_plain</item>
+    </string-array>
+
+    <string-array name="seller_gender_options">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Prefer not to say</item>
+    </string-array>
+</resources>

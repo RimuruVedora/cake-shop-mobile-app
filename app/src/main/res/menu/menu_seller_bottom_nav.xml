@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/seller_nav_home"
+        android:icon="@drawable/ic_nav_home"
+        android:title="@string/nav_home" />
+    <item
+        android:id="@+id/seller_nav_my_cakes"
+        android:icon="@drawable/ic_nav_cakes"
+        android:title="@string/nav_my_cakes" />
+    <item
+        android:id="@+id/seller_nav_my_orders"
+        android:icon="@drawable/ic_nav_orders"
+        android:title="@string/nav_my_orders" />
+    <item
+        android:id="@+id/seller_nav_my_shop"
+        android:icon="@drawable/ic_nav_shop"
+        android:title="@string/nav_my_shop" />
+    <item
+        android:id="@+id/seller_nav_profit"
+        android:icon="@drawable/ic_nav_profit"
+        android:title="@string/nav_profit" />
+    <item
+        android:id="@+id/seller_nav_profile"
+        android:icon="@drawable/ic_nav_profile"
+        android:title="@string/nav_profile" />
+</menu>
